@@ -1,0 +1,35 @@
+{
+  "name": "light",
+  "version": "0.1.0",
+  "private": false,
+  "description": "把 LightVela（lightvela.com 国内版 / lightvela.ai 国际版）账号里那把 OpenAI 兼容 API key 读出来：拉实例 → 走云存储文件通道读 .env → 打印 key 与 base URL。",
+  "type": "module",
+  "bin": {
+    "light": "./bin/light.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node ./bin/light.mjs",
+    "test": "node --test tests/light.test.mjs",
+    "check": "node --check bin/light.mjs && node --check src/api.mjs && node --check src/bson.mjs && node --check src/channel.mjs && node --check src/editions.mjs && node --check src/key.mjs && node --check src/session.mjs"
+  },
+  "keywords": [
+    "lightvela",
+    "api-key",
+    "cli",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gaotaichun/light.git"
+  }
+}
